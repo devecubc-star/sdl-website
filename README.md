@@ -5,7 +5,7 @@ A small static site (plain HTML, CSS and a little JavaScript; no build step) for
 ```
 index.html      Home: Mission, Vision, four-step process
 research.html   Research: sports-equipment circular economy cycle
-team.html       Team: 2 leads + 6 members
+team.html       Team: 2 leads + 4 members
 contact.html    Contact: survey link, email, phone numbers
 css/style.css   All styling (colours are variables at the top)
 js/main.js      Mobile menu, scroll animation, copy-email button

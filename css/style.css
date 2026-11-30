@@ -213,7 +213,7 @@ p { margin: 0 0 1em; }
 .group-title::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, var(--sage), transparent); border-radius: 2px; }
 .team-grid { display: grid; gap: 1.5rem; margin-bottom: 3.5rem; }
 .team-grid--leads { grid-template-columns: repeat(2, 1fr); }
-.team-grid--members { grid-template-columns: repeat(3, 1fr); }
+.team-grid--members { grid-template-columns: repeat(4, 1fr); }
 .person { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem 1.5rem; text-align: center; box-shadow: var(--shadow); transition: transform 0.25s; }
 .person:hover { transform: translateY(-4px); }
 .team-grid--leads .person { background: var(--grad-soft); border-radius: 2rem; padding: 2.25rem 2rem; }
